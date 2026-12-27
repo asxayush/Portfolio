@@ -16,7 +16,7 @@ const PROFILES = [
   ["Resume", "/resume.pdf"],
 ];
 
-// Navbar wala palette
+
 const css = `
 .ft{--bg:#121214;--text:#E4E4E7;--muted:#A1A1AA;--accent:#7AA2F7;
   background:var(--bg);color:var(--text);padding:64px 0 32px}
@@ -91,7 +91,7 @@ export default function Footer() {
               <a className="ft-mail" href={`mailto:${EMAIL}`}>Email me</a>
               <button type="button" onClick={copy}>{status}</button>
             </div>
-            <p>{EMAIL}</p>
+            
           </div>
           <div className="ft-cols">
             <Column title="Site" links={SITE} />
