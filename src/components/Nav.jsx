@@ -3,6 +3,11 @@ import { motion } from "motion/react";
 
 const links = ["About", "Projects", "Contact"];
 
+const scrollToId = (e, id) => {
+  e.preventDefault();
+  document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+};
+
 function Nav() {
   const [hovered, setHovered] = useState(null);
 
@@ -14,13 +19,23 @@ function Nav() {
       className="sticky top-0 z-50 border-b border-[#2E2E33] bg-[#121214]/80 backdrop-blur"
     >
       <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4">
-        <a href="#" className="text-lg font-semibold text-[#E4E4E7]">asxayush</a>
+        <a
+          href="#"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          className="text-lg font-semibold text-[#E4E4E7]"
+        >
+          asxayush
+        </a>
 
         <ul className="flex gap-1" onMouseLeave={() => setHovered(null)}>
           {links.map((link) => (
             <li key={link}>
               <a
                 href={`#${link.toLowerCase()}`}
+                onClick={(e) => scrollToId(e, link.toLowerCase())}
                 onMouseEnter={() => setHovered(link)}
                 className="relative block px-3 py-1.5 text-sm text-[#A1A1AA] transition-colors hover:text-[#E4E4E7]"
               >

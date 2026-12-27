@@ -1,18 +1,13 @@
-import React from 'react'
-import Nav from '../components/Nav'
-
 import ProfileCard from '@/components/ProfileCard'
 import { motion } from "motion/react";
 import Skills from '@/components/Skills';
 
 function Home() {
     return (
-        <div className='h-screen min-w-0 bg-accent-500 backdrop-blur-sm'>
-            <Nav />
-
+        <div className='min-h-screen min-w-0 bg-accent-500 backdrop-blur-sm'>
             <main className='mx-auto flex max-w-5xl flex-col items-center gap-8 px-4 pt-16 pb-8 md:flex-row'>
                 {/* Left */}
-                <div className='flex-1'>
+                <section id="about" className='flex-1 scroll-mt-16'>
                     <h1 className='font-sans text-5xl'>Hello, I'm Ayush...</h1>
                     <h2 className='mt-3 font-sans text-2xl'>Full Stack Developer</h2>
                     <h3 className='mt-4 max-w-md font-sans text-base leading-relaxed text-[#A1A1AA]'>
@@ -28,12 +23,12 @@ function Home() {
                     >
                         Download CV
                     </motion.a>
-                </div>
+                </section>
 
                 {/* Right */}
-                <div className='flex-1'>
+                <section id="projects" className='flex-1 scroll-mt-16'>
                     <ProfileCard />
-                </div>
+                </section>
 
                
             </main>
