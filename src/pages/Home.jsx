@@ -1,6 +1,6 @@
 import React from 'react'
 import Nav from '../components/Nav'
-import { Card, CardDescription, CardHeader } from '@/components/ui/card'
+
 import ProfileCard from '@/components/ProfileCard'
 import { motion } from "motion/react";
 import Skills from '@/components/Skills';

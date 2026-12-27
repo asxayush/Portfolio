@@ -4,14 +4,14 @@ import { FaGithub } from "react-icons/fa";
 const projects = [
     {
         name: "x0",
-        desc: "Multi-agent AI platform with RAG",
+        desc: "In Progress: A multi-agent AI platform with RAG",
         tech: ["LangChain", "RAG"],
-        github: "https://github.com/asxayush", // x0 ka repo link daalo
+        github: "https://github.com/asxayush/x0", // x0 ka repo link daalo
         live: "",
     },
     {
         name: "Marde IDE",
-        desc: "Yahan ek line likho ki ye kya karta hai",
+        desc: "In Progress: A collaborative online IDE for developers to code together in real-time.",
         tech: ["React"], // actual stack daalo
         github: "https://github.com/asxayush/Marde-IDE",
         live: "",
